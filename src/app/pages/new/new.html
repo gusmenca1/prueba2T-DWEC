@@ -1,0 +1,20 @@
+
+
+<form [formGroup]="form" (ngSubmit)="save()">
+  <label>Título</label>
+    <input type="text" formControlName="title" />
+  
+<br><br>
+  <label>Canal</label>
+    <input type="text" formControlName="channel" />
+  
+<br><br>
+<label>Rating</label>
+    <input type="number" formControlName="rating">
+<br><br>
+  <button type="submit" [disabled]="form.invalid">
+    Enviar
+  </button>
+</form>
+
+<p>{{ message }}</p>
